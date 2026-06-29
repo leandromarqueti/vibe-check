@@ -1,0 +1,30 @@
+{
+  "name": "vibe-check",
+  "version": "1.0.0",
+  "description": "API minimalista para coleta de feedbacks anônimos com análise de sentimento",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "feedback",
+    "sentiment-analysis",
+    "api"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20.11.0",
+    "@types/uuid": "^9.0.7",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "fastify": "^4.25.2",
+    "uuid": "^9.0.1"
+  }
+}
